@@ -1,0 +1,1 @@
+MI kernel： https://github.com/MiCode/Xiaomi_Kernel_OpenSource/tree/umi-q-oss
